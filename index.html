@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="Север — учебный каталог трёх проектов загородных домов с планировками и демо-заявкой на смету.">
+  <meta name="theme-color" content="#f4f3ed">
+  <title>Север — каталог загородных домов</title>
+  <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="style.css">
+  <script src="catalog.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <svg class="sprite" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+    <symbol id="arrow" viewBox="0 0 24 24"><path d="M4 12h15m-6-6 6 6-6 6"/></symbol>
+    <symbol id="diagonal" viewBox="0 0 24 24"><path d="M6 18 18 6M7 6h11v11"/></symbol>
+    <symbol id="down" viewBox="0 0 24 24"><path d="M12 4v15m-6-6 6 6 6-6"/></symbol>
+    <symbol id="back" viewBox="0 0 24 24"><path d="M20 12H5m6-6-6 6 6 6"/></symbol>
+    <symbol id="close" viewBox="0 0 24 24"><path d="m6 6 12 12M6 18 18 6"/></symbol>
+    <symbol id="plane" viewBox="0 0 24 24"><path d="m3 10 17-6-3.5 16-5.5-4.5-3.2 2.8.6-5.3zm5.4 3L20 4" stroke-linejoin="round"/></symbol>
+  </svg>
+  <a class="skip" href="#main">К содержанию</a>
+  <header class="shell masthead">
+    <a class="brand" href="#catalog" aria-label="Север — каталог">
+      <img src="assets/mark.svg" width="32" height="32" alt="">
+      <span>Север<span class="brand-dot">.</span></span>
+    </a>
+    <span class="studio">Бюро загородной архитектуры</span>
+    <nav aria-label="Основная навигация">
+      <a href="#projects">Проекты</a>
+      <a href="#compare">Сравнение</a>
+    </nav>
+    <span class="edition">Учебный проект</span>
+  </header>
+  <main class="shell" id="main">
+    <div id="catalog">
+      <section class="intro" aria-labelledby="catalog-title">
+        <div class="intro-heading">
+          <h1 id="catalog-title" tabindex="-1">Дома за городом</h1>
+          <p>Три проекта с разными планировками: от компактного дома на двоих до двухэтажного для большой семьи.</p>
+        </div>
+        <div class="spread">
+          <figure class="cover">
+            <img src="assets/proseka.webp" alt="Тёмный одноэтажный дом с широким остеклением и деревянной террасой среди берёз" width="1672" height="941" fetchpriority="high">
+            <figcaption><span>01 / Просека</span><span>Архитектурная визуализация</span></figcaption>
+          </figure>
+          <aside class="index" aria-labelledby="index-title">
+            <div class="index-top"><h2 id="index-title">Проекты домов</h2><span>01—03</span></div>
+            <ol id="index-list" class="index-list"></ol>
+            <a class="button button-accent" href="#compare">Сравнить дома <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
+          </aside>
+        </div>
+      </section>
+      <section id="projects" class="section" aria-labelledby="projects-title">
+        <div class="section-head"><h2 id="projects-title" tabindex="-1">Каталог</h2><span>Три проекта · 86—176 м²</span></div>
+        <div id="cards" class="cards"></div>
+      </section>
+      <section id="compare" class="section comparison" aria-labelledby="compare-title">
+        <div class="section-head"><h2 id="compare-title" tabindex="-1">Сравнение</h2><span>Что меняется от дома к дому</span></div>
+        <table aria-label="Сравнение трёх домов" id="compare-table"></table>
+      </section>
+      <noscript><p>Включите JavaScript, чтобы открыть планы домов и пройти демо-заявку.</p></noscript>
+    </div>
+    <article id="project" hidden></article>
+  </main>
+  <footer class="shell footer">
+    <a class="brand brand-small" href="#catalog" aria-label="Север — каталог"><img src="assets/mark.svg" width="26" height="26" alt=""><span>Север<span class="brand-dot">.</span></span></a>
+    <p>Учебный проект для портфолио. Бюро, дома и заявки вымышлены.</p>
+    <a href="case.html">О кейсе <svg class="icon" aria-hidden="true"><use href="#diagonal"/></svg></a>
+  </footer>
+  <dialog id="preview" aria-labelledby="preview-title" aria-describedby="preview-note">
+    <div class="dialog-head">
+      <h2 id="preview-title">Что увидит менеджер</h2>
+      <button class="icon-button" id="close-preview" type="button" aria-label="Закрыть" autofocus><svg class="icon" aria-hidden="true"><use href="#close"/></svg></button>
+    </div>
+    <p class="dialog-note" id="preview-note">Это предпросмотр. Ничего не отправлено в Telegram.</p>
+    <section class="chat" aria-label="Макет сообщения в Telegram">
+      <div class="chat-header"><span class="chat-mark"><svg class="icon" aria-hidden="true"><use href="#plane"/></svg></span><div><strong>Север · Заявки</strong><small>Макет чата Telegram</small></div></div>
+      <div class="chat-body"><div class="message">
+        <strong>Запрос сметы</strong>
+        <dl><div><dt>Дом</dt><dd data-preview="house"></dd></div><div><dt>Комплектация</dt><dd data-preview="kit"></dd></div><div><dt>Демо-контакт</dt><dd data-preview="contact"></dd></div></dl>
+      </div></div>
+    </section>
+  </dialog>
+</body>
+</html>

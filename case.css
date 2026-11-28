@@ -1,0 +1,16 @@
+.case-header>.button{margin-left:auto}
+.case{max-width:1120px}
+.case-intro{display:grid;grid-template-columns:1.55fr 1fr;align-items:end;gap:clamp(18px,4vw,60px);margin:clamp(32px,6vw,80px) 0 var(--section);padding-bottom:26px;border-bottom:1px solid var(--line)}
+.case h1{font-size:clamp(36px,5.7vw,78px);text-wrap:initial}
+.case p{font-size:clamp(15px,1.5vw,18px);line-height:1.55;color:var(--muted);max-width:65ch}
+.case p+p{margin-top:12px}
+.case-inline,.case-chapter figcaption a{text-decoration:underline;text-decoration-thickness:1px}
+.case-chapter{margin-top:var(--section)}
+.case-chapter h2{font-size:clamp(27px,3.15vw,44px);letter-spacing:-.035em;line-height:1.08;margin-bottom:11px}
+.case-chapter figure{margin-top:21px;border-top:1px solid var(--line);padding-top:10px}
+.case-chapter img{border:1px solid var(--line)}
+.case-chapter figcaption{color:var(--muted);margin-top:8px;font-size:13px;line-height:1.4}
+.case-preview{display:grid;grid-template-columns:1fr minmax(0,350px);align-items:center;gap:clamp(22px,6vw,85px);padding:clamp(18px,3.5vw,46px);background:var(--plan)}
+.case-preview figure{margin-top:0;padding-top:0;border:0;max-width:350px}
+.case-verification{border-block:1px solid var(--line);padding-block:20px}
+@media(max-width:720px){.case-intro,.case-preview{grid-template-columns:minmax(0,1fr)}.case-header>.button{min-height:42px}.case-preview figure{width:100%;margin-inline:auto}}
