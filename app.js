@@ -9,9 +9,6 @@ const preview = $('#preview');
 let viewId;
 let previewTrigger;
 
-$('#index-list').innerHTML = houses.map(house => `
-  <li><a href="#${house.id}"><span class="index-number">${house.number}</span><span class="index-name">${house.name}<small>${house.floors} · ${house.bedrooms}</small></span><span class="index-area">${house.area} м² ${icon('diagonal')}</span></a></li>`).join('');
-
 $('#cards').innerHTML = houses.map(house => `
   <article class="card">
     <a class="card-link" href="#${house.id}" aria-label="Открыть проект ${house.name}">

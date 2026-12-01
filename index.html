@@ -8,6 +8,7 @@
   <title>Север — каталог загородных домов</title>
   <link rel="icon" href="assets/mark.svg" type="image/svg+xml">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="woodcut.css">
   <script src="catalog.js" defer></script>
   <script src="app.js" defer></script>
 </head>
@@ -35,25 +36,17 @@
   </header>
   <main class="shell" id="main">
     <div id="catalog">
-      <section class="intro" aria-labelledby="catalog-title">
-        <div class="intro-heading">
-          <h1 id="catalog-title" tabindex="-1">Дома за городом</h1>
+      <section class="intro wood-hero" aria-labelledby="catalog-title">
+        <div class="wood-copy">
+          <h1 id="catalog-title" tabindex="-1">Дома за <span>городом<svg viewBox="0 0 280 15" preserveAspectRatio="none" aria-hidden="true"><path d="M3 9C64 2 122 13 183 8S249 4 277 7M7 13C88 8 121 15 203 11S248 8 268 10"/></svg></span></h1>
           <p>Три проекта с разными планировками: от компактного дома на двоих до двухэтажного для большой семьи.</p>
+          <a class="button button-dark" href="#projects">Смотреть проекты <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
-        <div class="spread">
-          <figure class="cover">
-            <img src="assets/proseka.webp" alt="Тёмный одноэтажный дом с широким остеклением и деревянной террасой среди берёз" width="1672" height="941" fetchpriority="high">
-            <figcaption><span>01 / Просека</span><span>Архитектурная визуализация</span></figcaption>
-          </figure>
-          <aside class="index" aria-labelledby="index-title">
-            <div class="index-top"><h2 id="index-title">Проекты домов</h2><span>01—03</span></div>
-            <ol id="index-list" class="index-list"></ol>
-            <a class="button button-accent" href="#compare">Сравнить дома <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a>
-          </aside>
-        </div>
+        <img class="wood-emblem" src="assets/woodland.webp" alt="Лесная эмблема «Север»: дом среди веток, шишек и папоротников" width="1120" height="1120" fetchpriority="high">
+        <a class="wood-note" href="#projects">загляните в каталог <svg viewBox="0 0 36 42" fill="none" aria-hidden="true"><path d="M26 3C14 2 7 11 11 17c3 5 10 5 10 0 0-3-7-4-10 2-4 7 0 15 9 19m-6-10 6 10-11-2"/></svg></a>
       </section>
       <section id="projects" class="section" aria-labelledby="projects-title">
-        <div class="section-head"><h2 id="projects-title" tabindex="-1">Каталог</h2><span>Три проекта · 86—176 м²</span></div>
+        <div class="section-head"><h2 id="projects-title" tabindex="-1">Каталог</h2><a class="compare-link" href="#compare">Сравнить дома <svg class="icon" aria-hidden="true"><use href="#down"/></svg></a></div>
         <div id="cards" class="cards"></div>
       </section>
       <section id="compare" class="section comparison" aria-labelledby="compare-title">
